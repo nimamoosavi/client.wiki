@@ -8,7 +8,7 @@ The library works with Java 8+, cost framework 1.0.1+
 
 ### Structure
 
-![Micro client-Diagram]([[/images/client.jpg |"Micro client Diagram"]])
+[[/images/client.jpg |"Micro client Diagram"]]
 
 this project create default Micro Client and used mapstruct library for casting object
 
