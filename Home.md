@@ -4,7 +4,7 @@ you can know more than in client library
 ### Requirements
 The library works with Java 8+, cost framework 1.0.1+
 
-## [FrameWork](http://devops01.icico.net.ir/nicico/cost-framework/wikis/home)
+## [FrameWork](https://github.com/nimamoosavi/core/wiki)
 
 ### Structure
 
